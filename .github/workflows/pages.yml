@@ -1,0 +1,17 @@
+name: Pages content
+on:
+  push:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/pages.yml"]
+  pull_request:
+    branches: [main]
+    paths: ["docs/**", ".github/workflows/pages.yml"]
+permissions:
+  contents: read
+jobs:
+  verify-docs:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify Pages entry point
+        run: test -s docs/index.html && test -s docs/architecture.html

@@ -1,6 +1,7 @@
 package main
 
 import (
+	"encoding/json"
 	"fmt"
 	"log"
 
@@ -8,12 +9,13 @@ import (
 )
 
 func main() {
-	result, err := analyticsengine.Execute([]analyticsengine.Command{
-		{ID: "primary", Action: "inspection", Priority: 5},
-		{ID: "secondary", Action: "inspection", Priority: 2},
-	})
+	result, err := analyticsengine.Calculate(analyticsengine.DefaultPortfolio())
 	if err != nil {
 		log.Fatal(err)
 	}
-	fmt.Printf("Real-estate operations: %v\n", result.Accepted)
+	encoded, err := json.MarshalIndent(result, "", "  ")
+	if err != nil {
+		log.Fatal(err)
+	}
+	fmt.Println(string(encoded))
 }
