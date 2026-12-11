@@ -1,0 +1,8 @@
+{
+  "algorithm": "aes-256-gcm",
+  "repository": "eco-real-estate-analytics-engine",
+  "iv": "q1XqI8CLuo6YSljw",
+  "authTag": "EGnPX3zaDa1q-H0ikkEakA",
+  "ciphertext": "hw7ddJx7inLUiQlNAtISGB6iPtH1MAU4Re3OzkvaPNBYfyLPzV_QPznz7GPBlFb51fdC5KMq0xh7nWeONTi3TT5P6jpnUHYSZHr6GcrtQgPKrddBgXzAIJ1kdGaJ74DkA5xVR-mbBm2Xvf7gdw_rlkOs1op67g2bdAQQycMD7aUG6x_D_9nVsYuAlmrniISqeD_mk-ul22g3qUyW7t_ZjMKynR9QTe-IpvsDWEjvBZrTGiz5xKHYrRtGr0UOtX4hPdS_lakM_bx4eHYMTAivQMRlltVNU8_yeS3ZuBoO-5tkiBPovuxFgjTaVdPNWlnZf9Hfe3rrXmdIIVlZHiOGY_pJNe8faVsf2-PyxXwvtX_IlHmB670xrJxvtXXtYN-EPd8e2IMIxcqRsseEf3qgG7uMFSo0TARVifq26d7nVYet2EzqFLzN0RkbfTWi3dYStMqqCxDVehDkPlJerk2PsG7a-Gp_CcoavG-uTjOx-1Y3z-LPx15NfPmKr4qSM-E6f-1JMHq7lCBtaA2e154dOmQSFK6-rPWUCVHeY0zb2tv8MAfl9wRRaWjHWptYQUGONG0SEIqXl9rrmhdmfP8AB--DF6tPrDo1sZl1ALCzxliPco6C45U2pwsWn-16E22J0e0wpgmUhPbbRu1tvBx_B1FhQBKe41Crk3fYaIDpTnHHz4YASth_WCBIMQ4P3834aAi1zONTIqnh2GQHjjV_xCBhDcYEhge6kTZ6Jxqi0xcUNaQo90tTePVwx1QkBPAJHUumvadT7BIXMdGj-UGkrn1MNPML-w",
+  "encryptedAt": "2026-12-11T10:35:36.736Z"
+}
